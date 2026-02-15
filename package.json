@@ -1,0 +1,15 @@
+{
+  "name": "enhanced-electron-app",
+  "version": "2.0.0",
+  "description": "Enhanced Electron note-taking app with tabs, dark mode, and auto-save",
+  "main": "main.js",
+  "scripts": {
+    "start": "electron ."
+  },
+  "keywords": ["electron", "notes", "dark-mode", "auto-save"],
+  "author": "Your Name",
+  "license": "MIT",
+  "devDependencies": {
+    "electron": "^28.0.0"
+  }
+}
